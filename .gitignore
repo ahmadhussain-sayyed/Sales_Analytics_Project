@@ -1,0 +1,16 @@
+# Raw company data
+01_Raw Data/
+
+# Private/cleaned datasets
+02_Python/*.csv
+02_Python/*.xlsb
+
+# Power BI
+06_PowerBi/*.pbix
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
